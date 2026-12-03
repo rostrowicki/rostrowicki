@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi, My Name is Robert! 👋
 
-<!--
-**rostrowicki/rostrowicki** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Senior full-stack developer – C#, .NET, Angular**
 
-Here are some ideas to get you started:
+## 🛠️ Tech stack
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🟣 .NET / C#
+- 🔷 TypeScript
+- 🅰️ Angular
+- 🗄️ T-SQL
+- 🧱 NHibernate
+- 🚌 NServiceBus
+- 🎮 Godot
+- 🐹 Go
+
+## 🤝 Let's connect
+
+If anything here sounds interesting, feel free to get in touch.
+You can find me on LinkedIn or drop me an email. I'm always up for a chat about tech, learning, developer communities, career growth, or just meeting fellow builders.
+
+- 💼 [LinkedIn](https://www.linkedin.com/in/robertostrowicki)
+- 🐙 [GitHub](https://github.com/rostrowicki)
